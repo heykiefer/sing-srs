@@ -1546,6 +1546,7 @@
         "dev.visualwebsiteoptimizer.com",
         "devicons.railway.com",
         "devnull.perfops.net",
+        "digitalassets.tesla.com",
         "digitalhub.fifa.com",
         "dims.apnews.com",
         "directory.fsf.org",
